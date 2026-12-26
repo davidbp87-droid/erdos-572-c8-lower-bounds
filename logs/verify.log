@@ -1,0 +1,5 @@
+n14_43: n=14 edges=43 C8-free (path method) OK
+n15_45: n=15 edges=45 C8-free (path method) OK
+path method == brute force on 200 random 9-vertex graphs OK
+negative control (planted C8 detected by both methods) OK
+ALL CHECKS PASS
