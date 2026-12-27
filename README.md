@@ -12,6 +12,17 @@ Explicit C8-free graphs (data/witnesses.json), independently verified:
 - **ex(14, C8) ≥ 43** (43-edge C8-free graph on 14 vertices);
 - **ex(15, C8) ≥ 45** (45-edge C8-free graph on 15 vertices).
 
+Structure of the witnesses (pointed out by the Erdős Problem a Day
+reviewer, 2026-12-27, and verified here directly from
+data/witnesses.json): the n=14 graph is two copies of K7 sharing the
+vertex 4 — {0,3,4,5,6,10,13} and {1,2,4,7,8,9,11} — plus the pendant
+edge 8-12, giving 21+21+1 = 43 edges; the n=15 graph is two copies of
+K7 sharing the vertex 6 — {0,1,2,3,4,5,6} and {6,8,9,10,11,13,14} —
+plus the triangle 0-7-12-0, giving 21+21+3 = 45 edges. So 43 and 45
+follow by hand from this block structure. As the reviewer notes, to
+say something new at n=14 would require a C8-free graph with 44 edges
+or a proof that none exists; neither is claimed here.
+
 No exact value is claimed. The exact value ex(14, C8) was attacked
 with a lex-leader + sequential-counter SAT encoding (code/genc8.c:
 edge variables, a clause forbidding each 8-cycle embedding,
